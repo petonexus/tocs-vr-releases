@@ -2,14 +2,14 @@
 
 **Same world. A new perspective.** Free VR mod for Trails of Cold Steel: tracked hands, battles and palm menus.
 
-> **1.6.9 - official release.** VR starts sooner after a save loads, and on the Link attack prompt Y does Rush and X does Burst. Save often.
+> **1.6.10 - official release.** Your first-person body no longer swings around when you start walking, and the view no longer shakes against walls and doors. Save often.
 > Tested on: Meta Quest 3 with Virtual Desktop; Windows 11, RTX 4080 SUPER.
 
-**[Download](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.6.9.zip)** · [Website](https://www.trailsvr.pro) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/6) · [Video](https://youtu.be/BCXjr3M0slI) · [Ko-fi](https://ko-fi.com/petonexus)
+**[Download](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.6.10.zip)** · [Website](https://www.trailsvr.pro) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/6) · [Video](https://youtu.be/BCXjr3M0slI) · [Ko-fi](https://ko-fi.com/petonexus)
 
 **Quick start**
 
-- 1.6.9: VR starts sooner after a save loads, and on the Link attack prompt Y does Rush and X does Burst.
+- 1.6.10: your first-person body no longer swings around when you start walking, and the view no longer shakes against walls.
 - Requires the Steam game (PC v1.6, English), Virtual Desktop and Visual C++ x86.
 - Extract the ZIP beside `ed8.exe`. Keep Steam open; start `tocs-vr\TocsVrPlayer.exe`.
 - Touch controls: left stick, A to confirm, B to go back. Hold the right Meta button to recenter.
@@ -32,15 +32,15 @@
 
 ## Download
 
-**[Download tocs-vr-1.6.9.zip](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.6.9.zip)** from the [latest release](https://github.com/petonexus/tocs-vr-releases/releases/latest).
+**[Download tocs-vr-1.6.10.zip](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.6.10.zip)** from the [latest release](https://github.com/petonexus/tocs-vr-releases/releases/latest).
 
-<sub>SHA-256: `70c22c6bae64e2c4f248866fcd840b502f1ef72431d6be0bcc14ee1571851e4e`</sub>
+<sub>SHA-256: `b28296bc35ddee276538f6c2244ea630967dcb0ef59953e9d60ef1815421a40b`</sub>
 
 <details>
-<summary><b>New in 1.6.9</b></summary>
+<summary><b>New in 1.6.10</b></summary>
 
-- VR now starts sooner after you load a save: the mod asks Virtual Desktop for the headset details while you are still on the title screen.
-- On the Link attack prompt in battle, the left controller's Y button now does Rush and X does Burst, matching the Xbox letters the game shows; elsewhere the buttons work as before.
+- Looking down in first person, your body no longer swings around when you start walking with your head turned: it turns toward where you look over a few frames instead of in one jump.
+- Walking into a wall, a closed door or a counter no longer makes the first-person view shake: the view holds still while you push against it.
 
 </details>
 
@@ -166,7 +166,7 @@ Use the VR menu for camera and panel options. Gamepad uses the game's native con
 
 | Stage | Theme | What it brings |
 |---|---|---|
-| **1.6.9 - current version** (Now) | Faster VR start and Rush on the Link attack prompt | VR starts sooner after a save loads; On the Link attack prompt, Y does Rush and X does Burst on the left controller; Battle tips show in the headset, the park battle floor is no longer black, and the first-person view stays out of big enemies |
+| **1.6.10 - current version** (Now) | A steadier first-person body and view | Your body no longer swings around when you start walking while looking down; The view no longer shakes when you walk into a wall or a door; VR starts sooner after a save loads, and on the Link attack prompt Y does Rush and X does Burst |
 | **1.6.x - fixes and maintenance** (Next) | Keep what exists working well | Fixes for reported problems and small, targeted improvements to existing features |
 | **Trails of Cold Steel II in VR** (Planned) | The next game | Bringing the VR mod to Trails of Cold Steel II |
 
