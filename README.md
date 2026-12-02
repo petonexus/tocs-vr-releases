@@ -2,14 +2,15 @@
 
 **Same world. A new perspective.** Free VR mod for Trails of Cold Steel: tracked hands, battles and palm menus.
 
-> **1.6.10 - official release.** Your first-person body no longer swings around when you start walking, and the view no longer shakes against walls and doors. Save often.
-> Tested on: Meta Quest 3 with Virtual Desktop; Windows 11, RTX 4080 SUPER.
+> **1.6.12** Millium's first-person fixes are included, and the VR renderer reuses identical stereo draw setup. Save often.
+> Previously tested setup for the mod: Meta Quest 3 with Virtual Desktop, Windows 11, and an RTX 4080 SUPER.
+> Version 1.6.12 passed offline production and package checks. Its XR-Sim field checks were inconclusive, and headset validation is pending.
 
-**[Download](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.6.10.zip)** · [Website](https://www.trailsvr.pro) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/6) · [Video](https://youtu.be/BCXjr3M0slI) · [Ko-fi](https://ko-fi.com/petonexus)
+**[Download](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.6.12.zip)** · [Website](https://www.trailsvr.pro) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/6) · [Video](https://youtu.be/BCXjr3M0slI) · [Ko-fi](https://ko-fi.com/petonexus)
 
 **Quick start**
 
-- 1.6.10: your first-person body no longer swings around when you start walking, and the view no longer shakes against walls.
+- 1.6.12 includes Millium's first-person visibility fixes and reduces repeated work in VR rendering.
 - Requires the Steam game (PC v1.6, English), Virtual Desktop and Visual C++ x86.
 - Extract the ZIP beside `ed8.exe`. Keep Steam open; start `tocs-vr\TocsVrPlayer.exe`.
 - Touch controls: left stick, A to confirm, B to go back. Hold the right Meta button to recenter.
@@ -32,15 +33,15 @@
 
 ## Download
 
-**[Download tocs-vr-1.6.10.zip](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.6.10.zip)** from the [latest release](https://github.com/petonexus/tocs-vr-releases/releases/latest).
+**[Download tocs-vr-1.6.12.zip](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.6.12.zip)** from the [latest release](https://github.com/petonexus/tocs-vr-releases/releases/latest).
 
-<sub>SHA-256: `b28296bc35ddee276538f6c2244ea630967dcb0ef59953e9d60ef1815421a40b`</sub>
+<sub>SHA-256: `48fa6bc5485b4b7ed8e6b3c192a1d85459fc4b368097dab82497360485cefb46`</sub>
 
 <details>
-<summary><b>New in 1.6.10</b></summary>
+<summary><b>New in 1.6.12</b></summary>
 
-- Looking down in first person, your body no longer swings around when you start walking with your head turned: it turns toward where you look over a few frames instead of in one jump.
-- Walking into a wall, a closed door or a counter no longer makes the first-person view shake: the view holds still while you push against it.
+- VR rendering reuses identical stereo draw setup to reduce CPU work.
+- Includes Millium's first-person visibility fixes in the field and in battle, plus an adjustment to Rean's field gestures so lifting his sword straight up does not trigger an attack.
 
 </details>
 
@@ -166,7 +167,7 @@ Use the VR menu for camera and panel options. Gamepad uses the game's native con
 
 | Stage | Theme | What it brings |
 |---|---|---|
-| **1.6.10 - current version** (Now) | A steadier first-person body and view | Your body no longer swings around when you start walking while looking down; The view no longer shakes when you walk into a wall or a door; VR starts sooner after a save loads, and on the Link attack prompt Y does Rush and X does Burst |
+| **1.6.12 - current version** (Now) | First-person visibility and VR rendering | Millium can lead in first person with tracked hands and her hair and hood out of her view; Repeated stereo draw setup uses less CPU work |
 | **1.6.x - fixes and maintenance** (Next) | Keep what exists working well | Fixes for reported problems and small, targeted improvements to existing features |
 | **Trails of Cold Steel II in VR** (Planned) | The next game | Bringing the VR mod to Trails of Cold Steel II |
 
