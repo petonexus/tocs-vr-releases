@@ -2,15 +2,15 @@
 
 **Same world. A new perspective.** Free VR mod for Trails of Cold Steel: tracked hands, battles and palm menus.
 
-> **1.6.13** The VR renderer does less CPU work per frame; the image is the same as 1.6.12. Save often.
+> **1.6.14** New 60 + DLSS + OFXR frame mode; the VR renderer is the same as 1.6.13. Save often.
 > Previously tested setup for the mod: Meta Quest 3 with Virtual Desktop, Windows 11, and an RTX 4080 SUPER.
-> Version 1.6.13 passed offline production and package checks. Headset validation is pending.
+> Version 1.6.14 passed offline production and package checks. Headset validation is pending.
 
-**[Download](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.6.13.zip)** · [Website](https://www.trailsvr.pro) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/6) · [Video](https://youtu.be/BCXjr3M0slI) · [Ko-fi](https://ko-fi.com/petonexus)
+**[Download](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.6.14.zip)** · [Website](https://www.trailsvr.pro) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/6) · [Video](https://youtu.be/BCXjr3M0slI) · [Ko-fi](https://ko-fi.com/petonexus)
 
 **Quick start**
 
-- 1.6.13 reduces repeated CPU work in VR rendering; 1.6.12 added Millium's first-person visibility fixes.
+- 1.6.14 adds a 60 + DLSS + OFXR frame mode; 1.6.13 reduced repeated CPU work in VR rendering.
 - Requires the Steam game (PC v1.6, English), Virtual Desktop and Visual C++ x86.
 - Extract the ZIP beside `ed8.exe`. Keep Steam open; start `tocs-vr\TocsVrPlayer.exe`.
 - Touch controls: left stick, A to confirm, B to go back. Hold the right Meta button to recenter.
@@ -24,8 +24,8 @@
 - **Experimental first-person combat.** Walk and see your whole body while choosing a target (stick or open hand, then A). Rean and Jusis swing a wide stroke, Laura and Fie cut, Elliot thrusts or swings, Emma cuts or thrusts, Gaius thrusts and Alisa draws her bow. The target HP bar follows the enemy.
 - **Menus, dialogue and story.** Dialogue and shops on a floating panel; the camp menu on your wrist, in front or following your gaze. Move, resize or park the gold battle panel. In first person, story scenes play in 3D through the game camera (default), through Rean's eyes (ultra-immersive, experimental) or on a screen.
 - **Map and comfort.** Minimap on your left wrist, field map, Quick Navigation and a gold marker on talkable NPCs. The VR menu holds immersion profiles, turning, scale, seated mode, eye height, arm reach and settings save/restore.
-- **Launcher and gamepad.** Choose English, Brazilian Portuguese or Spanish. Pick Touch or gamepad, the x64 presenter (default), the PC eye mirror and a frame mode (60 or 30, with DLSS or OFXR), and (with Touch) edit VR settings without starting the game. Gamepad plays in third person, without gestures or the VR menu. The redesigned in-headset VR menu is experimental.
-- **Image, DLSS and recording.** DLSS Quality (default, 100%), Performance (77%) or Ultra performance (67%); DLSS needs the x64 presenter and a compatible NVIDIA GPU, the last two need RTX. In first person it adds depth reprojection for stick movement and turns, character frame generation at 90 or 120 Hz and foveated reconstruction; it can be turned off for battles. DLSS is experimental (trails may appear) and never combined with OFXR, an optional external tool that is not bundled. The PC window can show both eyes stitched for recording.
+- **Launcher and gamepad.** Choose English, Brazilian Portuguese or Spanish. Pick Touch or gamepad, the x64 presenter (default), the PC eye mirror and a frame mode (60 or 30, with DLSS or OFXR, or 60 with both), and (with Touch) edit VR settings without starting the game. Gamepad plays in third person, without gestures or the VR menu. The redesigned in-headset VR menu is experimental.
+- **Image, DLSS and recording.** DLSS Quality (default, 100%), Performance (77%) or Ultra performance (67%); DLSS needs the x64 presenter and a compatible NVIDIA GPU, the last two need RTX. In first person it adds depth reprojection for stick movement and turns, character frame generation at 90 or 120 Hz and foveated reconstruction; it can be turned off for battles. DLSS is experimental (trails may appear) and combined with OFXR, an optional external tool that is not bundled, only in the 60 + DLSS + OFXR mode. The PC window can show both eyes stitched for recording.
 
 ## Optional add-ons
 
@@ -33,15 +33,16 @@
 
 ## Download
 
-**[Download tocs-vr-1.6.13.zip](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.6.13.zip)** from the [latest release](https://github.com/petonexus/tocs-vr-releases/releases/latest).
+**[Download tocs-vr-1.6.14.zip](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.6.14.zip)** from the [latest release](https://github.com/petonexus/tocs-vr-releases/releases/latest).
 
-<sub>SHA-256: `35230b3a2760e5c627e8af53b8bf5644b12a43a3602656285265e240651e4aa1`</sub>
+<sub>SHA-256: `7ca104082a7b29e4df9282889fa68e2d0f4b8dc922c78e0a9582947bce417915`</sub>
 
 <details>
-<summary><b>New in 1.6.13</b></summary>
+<summary><b>New in 1.6.14</b></summary>
 
-- The VR renderer does less CPU work per frame: cheaper camera checks, and the DLSS character motion capture reuses data already on the GPU.
-- Same image as 1.6.12: the changes only remove repeated work.
+- New launcher frame mode: 60 + DLSS + OFXR, with VD at 90 Hz; OFXR doubles or triples the frames as needed.
+- Its first Start sets OFXR up for this game once: Hybrid with the mod's DLSS motion data, automatic 2x-3x, foveated Hybrid, no Neural Rendering. A backup is kept; later OFXR changes stay yours.
+- Same VR renderer as 1.6.13.
 
 </details>
 
@@ -70,8 +71,8 @@
 
 - Look ahead at startup. Hold right Meta to recenter; VR settings offers step turning.
 - Game controller: third person, L3+R3 recenter; no Touch gestures or VR menu.
-- Frame modes: 60 + DLSS (recommended) with VD at 90 or 120 Hz (120 is a little smoother), or 60 + OFXR 2x with VD at 120 Hz; 30 + DLSS or 30 + OFXR 3x (ghosting) with VD at 90 Hz. Set VD and OFXR yourself; the launcher refuses a mode that does not match OFXR and backs up settings.xml.
-- Optional OFXR (external): https://github.com/tig3rmast3r/OFXR-Bridge. Start it first, use x64 and turn VD SSW off.
+- Frame modes: 60 + DLSS (recommended) with VD at 90 or 120 Hz (120 is a little smoother), 60 + DLSS + OFXR with VD at 90 Hz, or 60 + OFXR 2x with VD at 120 Hz; 30 + DLSS or 30 + OFXR 3x (ghosting) with VD at 90 Hz. Set VD yourself and start OFXR first; the launcher refuses a mode that does not match OFXR and backs up settings.xml.
+- Optional OFXR (external, 0.4 or newer): https://github.com/tig3rmast3r/OFXR-Bridge. Start it first, use x64 and turn VD SSW off.
 - Panel brightness and opacity: copy `vr\settings.ini.default` to `vr\settings.ini` if it is absent, then under [Video] set panel_brightness (50-150) and panel_opacity (40-100); both default to 100.
 
 </details>
@@ -137,7 +138,7 @@ Use the VR menu for camera and panel options. Gamepad uses the game's native con
 <details>
 <summary><b>Show all 9</b></summary>
 
-- **DLSS is experimental.** Fast movement can leave faint trails. DLSS never runs with OFXR, the optional external frame tool: together they miss 120 Hz in busy scenes. If DLSS bothers you, pick an OFXR frame mode.
+- **DLSS is experimental.** Fast movement can leave faint trails. DLSS runs with OFXR, the optional external frame tool, only in the 60 + DLSS + OFXR mode with VD at 90 Hz: together they miss 120 Hz in busy scenes. If DLSS bothers you, pick an OFXR-only frame mode.
 - **Smooth walking and turning.** Stick smoothing needs DLSS and first person. Some markers can flicker when you walk sideways, the VR menu sways in smooth turns, and turns in game-camera story scenes are less smooth.
 - **Less tested.** Little testing so far: the hand pointer, F2 problem capture, gamepad in the miniature, enemy status icons, the mod's character frame generation, real steps in battle, the full package and later chapters.
 - **Enemy Analysis.** Checked only in first-person battle via View Specifics. Other ways to open it, and the miniature, may leave out details.
@@ -167,11 +168,11 @@ Use the VR menu for camera and panel options. Gamepad uses the game's native con
 
 | Stage | Theme | What it brings |
 |---|---|---|
-| **1.6.13 - current version** (Now) | Less CPU work in VR rendering | Cheaper camera checks on every frame; DLSS character motion capture reuses data already on the GPU; Millium can lead in first person with tracked hands (since 1.6.12) |
+| **1.6.14 - current version** (Now) | DLSS together with OFXR | New 60 + DLSS + OFXR frame mode, with VD at 90 Hz; The launcher sets OFXR up once: Hybrid, automatic 2x-3x; Less CPU work in VR rendering (since 1.6.13) |
 | **1.6.x - fixes and maintenance** (Next) | Keep what exists working well | Fixes for reported problems and small, targeted improvements to existing features |
 | **Trails of Cold Steel II in VR** (Planned) | The next game | Bringing the VR mod to Trails of Cold Steel II |
 
-Player requests can be added to the list. *(Roadmap reviewed 2026-11-23.)*
+Player requests can be added to the list. *(Roadmap reviewed 2026-12-10.)*
 
 </details>
 
