@@ -18,14 +18,14 @@
 ## Features
 
 - **First-person exploration.** Stereo first person with a visible body, tracked hands and fingers, leaning, and smooth or snap turning (15 to 90 degrees). Play seated or standing; real steps move the character. Starting in first person with Touch lets you switch views during exploration. If you start in third person, choose first person and restart once to enable live switching.
-- **Hands and weapons.** Hold the right grip to draw your leader's weapon and swing to attack (it triggers the attack; no collision combat). School leaders through chapter 3 have their own weapons; Rean has an optional hip holster. Alisa shoots her bow with both grips and Gaius thrusts his lance.
+- **Hands and weapons.** Hold the right grip to draw your leader's weapon and swing to attack (it triggers the attack; no collision combat). The nine first Class VII students have their own weapons and Millium punches; Rean has an optional hip holster. Alisa shoots her bow with both grips and Gaius thrusts his lance.
 - **Three ways to battle.** The original third-person camera, a tabletop miniature you turn, tilt and scale, or experimental first person. HP bars hang under allies and enemies; in third person and the miniature X shows or hides them, and hidden bars pop up on damage or healing. With Touch and first-person exploration, the right stick turns the third-person view. Battles stay turn-based; switch the view in VR settings or the Touch launcher options.
 - **ARCUS on your palm.** With Wrist only, the command wheel, targets and Arts/Crafts lists sit on your left palm. Pick with the stick and A, or confirm an Art with a character pose (glowing rings, haptics). In first-person and tabletop battles, point an open hand at an ally for a single-target item or Tear Art. Battle results open in a window in front of you.
-- **Experimental first-person combat.** Walk and see your whole body while choosing a target (stick or open hand, then A). Rean and Jusis swing a wide stroke, Laura and Fie cut, Elliot thrusts or swings, Emma cuts or thrusts, Gaius thrusts and Alisa draws her bow. The target HP bar follows the enemy.
+- **Experimental first-person combat.** Walk and see your whole body while choosing a target (stick or open hand, then A). Rean and Jusis swing a wide stroke, Laura and Fie cut, Elliot thrusts or swings, Emma cuts or thrusts, Gaius thrusts, Millium punches, Sara swings her sword and Alisa draws her bow. The target HP bar follows the enemy.
 - **Menus, dialogue and story.** Dialogue and shops on a floating panel; the camp menu on your wrist, in front or following your gaze. Move, resize or park the gold battle panel. In first person, story scenes play in 3D through the game camera (default), through Rean's eyes (ultra-immersive, experimental) or on a screen.
 - **Map and comfort.** Minimap on your left wrist, field map, Quick Navigation and a gold marker on talkable NPCs. The VR menu holds immersion profiles, turning, scale, seated mode, eye height, arm reach and settings save/restore.
 - **Launcher and gamepad.** Choose English, Brazilian Portuguese or Spanish. Pick Touch or gamepad, the x64 presenter (default), the PC eye mirror and a frame mode (60 or 30, with DLSS or OFXR, or 60 with both), and (with Touch) edit VR settings without starting the game. Gamepad plays in third person, without gestures or the VR menu. The redesigned in-headset VR menu is experimental.
-- **Image, DLSS and recording.** DLSS Quality (default, 100%), Performance (77%) or Ultra performance (67%); DLSS needs the x64 presenter and a compatible NVIDIA GPU, the last two need RTX. In first person it adds depth reprojection for stick movement and turns, character frame generation at 90 or 120 Hz and foveated reconstruction; it can be turned off for battles. DLSS is experimental (trails may appear) and combined with OFXR, an optional external tool that is not bundled, only in the 60 + DLSS + OFXR mode. On a DLSS frame mode an experimental box swaps DLSS for AMD FSR, for GPUs without DLSS (off by default, not yet tried on AMD cards). The PC window can show both eyes stitched for recording.
+- **Image, DLSS and recording.** DLSS Quality (default, 100%), Performance (77%) or Ultra performance (67%); DLSS needs the x64 presenter and a compatible NVIDIA GPU, the last two need RTX or the FSR box. In first person it adds depth reprojection for stick movement and turns, character frame generation at 90 or 120 Hz and foveated reconstruction; it can be turned off for battles. DLSS is experimental (trails may appear) and combined with OFXR, an optional external tool that is not bundled, only in the 60 + DLSS + OFXR mode. On a DLSS frame mode an experimental box swaps DLSS for AMD FSR, for GPUs without DLSS (off by default, not yet tried on AMD cards). The PC window can show both eyes stitched for recording.
 
 ## Optional add-ons
 
@@ -53,7 +53,7 @@
 
 - **The game.** Trails of Cold Steel on Steam, PC version 1.6, English (`ed8.exe`).
 - **VR.** A headset with Virtual Desktop as the active OpenXR runtime. Tested with a Meta Quest 3 and Touch controllers.
-- **Visual C++.** Microsoft Visual C++ Redistributable 2015-2022 (x86). Without it the game does not start.
+- **Visual C++.** Microsoft Visual C++ Redistributable 2015-2022 (x86). Without it the game does not start. The FSR box also needs the x64 version.
 
 **Install**
 
@@ -97,6 +97,7 @@ Right hand leads; Alisa's bow uses the left. 🧪 = *(experimental)*, needs more
 | <kbd>Left trigger</kbd> | Field map. |
 | <kbd>Right trigger</kbd> <sub>hold</sub> | Quick Navigation (fast travel) on a flat screen. |
 | <kbd>Right trigger</kbd> <sub>hold, in a scene</sub> | Speed up the scene with the game's turbo (Scene turbo in the launcher). |
+| <kbd>Left grip</kbd>, <kbd>Right trigger</kbd> | Hold both: notebook. |
 | <kbd>X</kbd> <sub>hold, left</sub> | Show the field HUD. |
 | <kbd>Y</kbd> <sub>click, left</sub> | Switch the field leader. |
 | <kbd>Right stick</kbd> <sub>click</sub> | VR settings menu. Left stick changes values, A selects, B closes. |
@@ -113,18 +114,19 @@ Right hand leads; Alisa's bow uses the left. 🧪 = *(experimental)*, needs more
 | <kbd>A</kbd> / <kbd>B</kbd> | Confirm / cancel. |
 | <kbd>Left trigger</kbd> <sub>hold</sub> | S-Craft: hold, push the stick to the S-Craft, press A. |
 | <kbd>Right trigger</kbd> | Skip the battle animation. |
-| **Arm swing** <sub>target pick</sub> | First-person Attack: hold right grip, left free. Rean/Jusis: wide forward, side or down stroke. Laura/Fie: cut. Elliot: thrust or swing. Emma: cut/thrust. Gaius: thrust. 🧪 |
+| **Arm swing** <sub>target pick</sub> | First-person Attack: hold right grip, left free. Rean/Jusis/Sara: wide forward, side or down stroke. Laura/Fie: cut. Elliot: thrust/swing. Emma: cut/thrust. Gaius: thrust. Millium: punch. 🧪 |
 | **Alisa:** bow <sub>target pick</sub> | First-person Attack: hold left grip; grip near bow with right, pull, release right grip. Left release cancels; A also confirms. 🧪 |
 | <kbd>Left grip</kbd> <sub>hold</sub> | Link: stick selects, A confirms; A = Assist in Link Attack. Alisa uses this grip for her bow. |
-| <kbd>Right grip</kbd> <sub>hold</sub> | Swap: choose with stick, A confirms. First-person Attack: grip plus swing. |
-| <kbd>X</kbd> <sub>click, left</sub> | 3rd person, miniature: show/hide HP bars. |
-| <kbd>Y</kbd> <sub>click, left</sub> | Burst during a Link Attack. 🧪 |
+| <kbd>Right grip</kbd> <sub>hold</sub> | Swap (first person: X): stick, then A. First-person Attack: grip plus swing. |
+| <kbd>X</kbd> <sub>click, left</sub> | Show/hide HP bars. Link Attack prompt: Burst. |
+| <kbd>Y</kbd> <sub>click, left</sub> | Link Attack prompt: Rush. 🧪 |
 
 **Menus, dialogue and results**
 
 | Control | What it does |
 |:--|:--|
 | <kbd>Left stick</kbd>, <kbd>A</kbd>, <kbd>B</kbd> | Move, confirm and go back in menus, shops and dialogue. |
+| <kbd>Left grip</kbd> / <kbd>Right grip</kbd> | Character or tab switch (the game's LB / RB). |
 
 **Anywhere**
 
@@ -147,7 +149,7 @@ Use the VR menu for camera and panel options. Gamepad uses the game's native con
 - **Keep the default outfits.** Other outfits may show the body or hands wrongly; report the outfit and scene.
 - **Gamepad uses third person.** No hand gestures, VR menu or mod HP bars; panel settings apply at game start. Launcher VR settings need Touch controllers.
 - **Flat screens, restarts and tested setup.** Title and loading screens are flat; battle results open in a window. Scene options need first person with Touch. Some camera and world-size settings need a restart. Tested: Meta Quest 3, Virtual Desktop, 3440x1440 monitor; 1920x1080 not rechecked.
-- **Not in the mod.** No left-handed mode, positional audio or native 90 FPS. Characters who join after chapter 3 have no VR weapon; minigames are not adapted for VR.
+- **Not in the mod.** No left-handed mode, positional audio or native 90 FPS. Crow and Sara use the game's hands in the field; no VR minigames.
 
 </details>
 
@@ -169,9 +171,9 @@ Use the VR menu for camera and panel options. Gamepad uses the game's native con
 
 | Stage | Theme | What it brings |
 |---|---|---|
-| **1.7.0 - current version** (Now) | Experimental FSR for AMD GPUs | Experimental FSR box for GPUs without DLSS (off by default); Sara and Millium fixes in first-person battle; 60 + DLSS + OFXR frame mode (since 1.6.14) |
+| **1.7.0 - current version** (Now) | Experimental FSR for AMD GPUs | Experimental FSR box for GPUs without DLSS (off by default); Sara and Millium fixes in first-person battle |
 | **1.7.x - fixes and maintenance** (Next) | Keep what exists working well | Fixes for reported problems and small, targeted improvements to existing features |
-| **Trails of Cold Steel II in VR** (Planned) | The next game | Bringing the VR mod to Trails of Cold Steel II |
+| **Trails of Cold Steel II in VR** (Planned) | The next game | The mod for the next game |
 
 Player requests can be added to the list. *(Roadmap reviewed 2026-12-10.)*
 
