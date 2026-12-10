@@ -2,15 +2,15 @@
 
 **Same world. A new perspective.** Free VR mod for Trails of Cold Steel: tracked hands, battles and palm menus.
 
-> **1.7.0** Experimental FSR for GPUs without DLSS (off by default), Sara and Millium battle fixes and a rebuilt presenter. Save often.
+> **1.7.1** The experimental FSR box for GPUs without DLSS now works (off by default). Save often.
 > Previously tested setup for the mod: Meta Quest 3 with Virtual Desktop, Windows 11, and an RTX 4080 SUPER.
-> Version 1.7.0 passed offline production and package checks. Headset validation is pending.
+> Version 1.7.1 passed offline production and package checks. Headset validation is pending.
 
-**[Download](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.7.0.zip)** · [Website](https://www.trailsvr.pro) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/6) · [Video](https://youtu.be/BCXjr3M0slI) · [Ko-fi](https://ko-fi.com/petonexus)
+**[Download](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.7.1.zip)** · [Website](https://www.trailsvr.pro) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/6) · [Video](https://youtu.be/BCXjr3M0slI) · [Ko-fi](https://ko-fi.com/petonexus)
 
 **Quick start**
 
-- 1.7.0 adds an experimental FSR box for GPUs without DLSS; 1.6.14 added a 60 + DLSS + OFXR frame mode.
+- 1.7.1 makes the experimental FSR box work; 1.7.0 added it with Sara and Millium battle fixes.
 - Requires the Steam game (PC v1.6, English), Virtual Desktop and Visual C++ x86.
 - Extract the ZIP beside `ed8.exe`. Keep Steam open; start `tocs-vr\TocsVrPlayer.exe`.
 - Touch controls: left stick, A to confirm, B to go back. Hold the right Meta button to recenter.
@@ -33,17 +33,15 @@
 
 ## Download
 
-**[Download tocs-vr-1.7.0.zip](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.7.0.zip)** from the [latest release](https://github.com/petonexus/tocs-vr-releases/releases/latest).
+**[Download tocs-vr-1.7.1.zip](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.7.1.zip)** from the [latest release](https://github.com/petonexus/tocs-vr-releases/releases/latest).
 
-<sub>SHA-256: `6438bf15c8da86e724b12a085a8c483151ba10a5b1593bea40cd5a99231c3df9`</sub>
+<sub>SHA-256: `6bf1c4257b2ffc1d7d1c9c55f3dcced0cc90f4c92b7470173623753dbf976f37`</sub>
 
 <details>
-<summary><b>New in 1.7.0</b></summary>
+<summary><b>New in 1.7.1</b></summary>
 
-- Experimental, off by default: a launcher box swaps DLSS for AMD FSR (bundled) on a DLSS frame mode, for GPUs without DLSS. Not tested on AMD cards yet; if the image breaks, untick it and tell us.
-- The 60 + OFXR 2x and 30 + OFXR 3x modes no longer turn DLSS on at start.
-- First-person battle: Millium's punch and Sara's sword answer the held grip, Sara's weapons follow her hands and her Arts pose is set; Sara's head no longer shows in first-person exploration.
-- The x64 presenter is rebuilt from current code: heavy scenes use the smaller DLSS area planned since 1.6.7, and the character pass does less work.
+- The experimental FSR box now works: in 1.7.0 it always fell back to the plain image. With FSR on, heavy scenes are drawn at full size.
+- Same game changes as 1.7.0.
 
 </details>
 
@@ -171,7 +169,7 @@ Use the VR menu for camera and panel options. Gamepad uses the game's native con
 
 | Stage | Theme | What it brings |
 |---|---|---|
-| **1.7.0 - current version** (Now) | Experimental FSR for AMD GPUs | Experimental FSR box for GPUs without DLSS (off by default); Sara and Millium fixes in first-person battle |
+| **1.7.1 - current version** (Now) | Experimental FSR for AMD GPUs | Experimental FSR box for GPUs without DLSS, working from 1.7.1; Sara and Millium fixes in first-person battle (since 1.7.0) |
 | **1.7.x - fixes and maintenance** (Next) | Keep what exists working well | Fixes for reported problems and small, targeted improvements to existing features |
 | **Trails of Cold Steel II in VR** (Planned) | The next game | The mod for the next game |
 
