@@ -2,15 +2,15 @@
 
 **Same world. A new perspective.** Free VR mod for Trails of Cold Steel: tracked hands, battles and palm menus.
 
-> **1.6.14** New 60 + DLSS + OFXR frame mode; the VR renderer is the same as 1.6.13. Save often.
+> **1.7.0** Experimental FSR for GPUs without DLSS (off by default), Sara and Millium battle fixes and a rebuilt presenter. Save often.
 > Previously tested setup for the mod: Meta Quest 3 with Virtual Desktop, Windows 11, and an RTX 4080 SUPER.
-> Version 1.6.14 passed offline production and package checks. Headset validation is pending.
+> Version 1.7.0 passed offline production and package checks. Headset validation is pending.
 
-**[Download](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.6.14.zip)** · [Website](https://www.trailsvr.pro) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/6) · [Video](https://youtu.be/BCXjr3M0slI) · [Ko-fi](https://ko-fi.com/petonexus)
+**[Download](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.7.0.zip)** · [Website](https://www.trailsvr.pro) · [Nexus Mods](https://www.nexusmods.com/thelegendofheroestrailsofcoldsteel/mods/6) · [Video](https://youtu.be/BCXjr3M0slI) · [Ko-fi](https://ko-fi.com/petonexus)
 
 **Quick start**
 
-- 1.6.14 adds a 60 + DLSS + OFXR frame mode; 1.6.13 reduced repeated CPU work in VR rendering.
+- 1.7.0 adds an experimental FSR box for GPUs without DLSS; 1.6.14 added a 60 + DLSS + OFXR frame mode.
 - Requires the Steam game (PC v1.6, English), Virtual Desktop and Visual C++ x86.
 - Extract the ZIP beside `ed8.exe`. Keep Steam open; start `tocs-vr\TocsVrPlayer.exe`.
 - Touch controls: left stick, A to confirm, B to go back. Hold the right Meta button to recenter.
@@ -25,7 +25,7 @@
 - **Menus, dialogue and story.** Dialogue and shops on a floating panel; the camp menu on your wrist, in front or following your gaze. Move, resize or park the gold battle panel. In first person, story scenes play in 3D through the game camera (default), through Rean's eyes (ultra-immersive, experimental) or on a screen.
 - **Map and comfort.** Minimap on your left wrist, field map, Quick Navigation and a gold marker on talkable NPCs. The VR menu holds immersion profiles, turning, scale, seated mode, eye height, arm reach and settings save/restore.
 - **Launcher and gamepad.** Choose English, Brazilian Portuguese or Spanish. Pick Touch or gamepad, the x64 presenter (default), the PC eye mirror and a frame mode (60 or 30, with DLSS or OFXR, or 60 with both), and (with Touch) edit VR settings without starting the game. Gamepad plays in third person, without gestures or the VR menu. The redesigned in-headset VR menu is experimental.
-- **Image, DLSS and recording.** DLSS Quality (default, 100%), Performance (77%) or Ultra performance (67%); DLSS needs the x64 presenter and a compatible NVIDIA GPU, the last two need RTX. In first person it adds depth reprojection for stick movement and turns, character frame generation at 90 or 120 Hz and foveated reconstruction; it can be turned off for battles. DLSS is experimental (trails may appear) and combined with OFXR, an optional external tool that is not bundled, only in the 60 + DLSS + OFXR mode. The PC window can show both eyes stitched for recording.
+- **Image, DLSS and recording.** DLSS Quality (default, 100%), Performance (77%) or Ultra performance (67%); DLSS needs the x64 presenter and a compatible NVIDIA GPU, the last two need RTX. In first person it adds depth reprojection for stick movement and turns, character frame generation at 90 or 120 Hz and foveated reconstruction; it can be turned off for battles. DLSS is experimental (trails may appear) and combined with OFXR, an optional external tool that is not bundled, only in the 60 + DLSS + OFXR mode. On a DLSS frame mode an experimental box swaps DLSS for AMD FSR, for GPUs without DLSS (off by default, not yet tried on AMD cards). The PC window can show both eyes stitched for recording.
 
 ## Optional add-ons
 
@@ -33,16 +33,17 @@
 
 ## Download
 
-**[Download tocs-vr-1.6.14.zip](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.6.14.zip)** from the [latest release](https://github.com/petonexus/tocs-vr-releases/releases/latest).
+**[Download tocs-vr-1.7.0.zip](https://github.com/petonexus/tocs-vr-releases/releases/latest/download/tocs-vr-1.7.0.zip)** from the [latest release](https://github.com/petonexus/tocs-vr-releases/releases/latest).
 
-<sub>SHA-256: `7ca104082a7b29e4df9282889fa68e2d0f4b8dc922c78e0a9582947bce417915`</sub>
+<sub>SHA-256: `6438bf15c8da86e724b12a085a8c483151ba10a5b1593bea40cd5a99231c3df9`</sub>
 
 <details>
-<summary><b>New in 1.6.14</b></summary>
+<summary><b>New in 1.7.0</b></summary>
 
-- New launcher frame mode: 60 + DLSS + OFXR, with VD at 90 Hz; OFXR doubles or triples the frames as needed.
-- Its first Start sets OFXR up for this game once: Hybrid with the mod's DLSS motion data, automatic 2x-3x, foveated Hybrid, no Neural Rendering. A backup is kept; later OFXR changes stay yours.
-- Same VR renderer as 1.6.13.
+- Experimental, off by default: a launcher box swaps DLSS for AMD FSR (bundled) on a DLSS frame mode, for GPUs without DLSS. Not tested on AMD cards yet; if the image breaks, untick it and tell us.
+- The 60 + OFXR 2x and 30 + OFXR 3x modes no longer turn DLSS on at start.
+- First-person battle: Millium's punch and Sara's sword answer the held grip, Sara's weapons follow her hands and her Arts pose is set; Sara's head no longer shows in first-person exploration.
+- The x64 presenter is rebuilt from current code: heavy scenes use the smaller DLSS area planned since 1.6.7, and the character pass does less work.
 
 </details>
 
@@ -168,8 +169,8 @@ Use the VR menu for camera and panel options. Gamepad uses the game's native con
 
 | Stage | Theme | What it brings |
 |---|---|---|
-| **1.6.14 - current version** (Now) | DLSS together with OFXR | New 60 + DLSS + OFXR frame mode, with VD at 90 Hz; The launcher sets OFXR up once: Hybrid, automatic 2x-3x; Less CPU work in VR rendering (since 1.6.13) |
-| **1.6.x - fixes and maintenance** (Next) | Keep what exists working well | Fixes for reported problems and small, targeted improvements to existing features |
+| **1.7.0 - current version** (Now) | Experimental FSR for AMD GPUs | Experimental FSR box for GPUs without DLSS (off by default); Sara and Millium fixes in first-person battle; 60 + DLSS + OFXR frame mode (since 1.6.14) |
+| **1.7.x - fixes and maintenance** (Next) | Keep what exists working well | Fixes for reported problems and small, targeted improvements to existing features |
 | **Trails of Cold Steel II in VR** (Planned) | The next game | Bringing the VR mod to Trails of Cold Steel II |
 
 Player requests can be added to the list. *(Roadmap reviewed 2026-12-10.)*
@@ -205,4 +206,4 @@ Made independently in spare time. Ko-fi donations are optional and are not a pre
 
 ---
 
-<sub>Unofficial fan mod. No Falcom/NVIDIA endorsement. Trails IP belongs to its owners. Requires your own game; no game files. NVIDIA components have separate licenses. Original mod code Copyright © 2026 petonexus; third-party components (SenPatcher, the Khronos OpenXR loader and others, all included in the ZIP) keep their own licenses: [LICENSE.txt](tocs-vr/LICENSE.txt), [THIRD_PARTY_NOTICES.txt](tocs-vr/THIRD_PARTY_NOTICES.txt) and `tocs-vr/licenses/` in every ZIP.</sub>
+<sub>Unofficial fan mod. No Falcom/NVIDIA/AMD endorsement. Trails IP belongs to its owners. Requires your own game; no game files. NVIDIA and AMD components have separate licenses. Original mod code Copyright © 2026 petonexus; third-party components (SenPatcher, the Khronos OpenXR loader and others, all included in the ZIP) keep their own licenses: [LICENSE.txt](tocs-vr/LICENSE.txt), [THIRD_PARTY_NOTICES.txt](tocs-vr/THIRD_PARTY_NOTICES.txt) and `tocs-vr/licenses/` in every ZIP.</sub>
